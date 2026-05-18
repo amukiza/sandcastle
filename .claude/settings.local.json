@@ -26,7 +26,8 @@
       "WebFetch(domain:www.daytona.io)",
       "WebFetch(domain:www.npmjs.com)",
       "Bash(git diff:*)",
-      "WebFetch(domain:vercel.com)"
+      "WebFetch(domain:vercel.com)",
+      "WebFetch(domain:docs.factory.ai)"
     ]
   }
 }
